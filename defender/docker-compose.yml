@@ -1,0 +1,6 @@
+services:
+  defender:
+    build: .
+    container_name: defender
+    ports:
+      - "8000:8000"
